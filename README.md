@@ -21,7 +21,7 @@
 
 - 🚀 Love to talk about **`Backend frameworks like NestJs or ExpressJs`**
 
-- 📝 Checkout my [resume](https://drive.google.com/file/d/1H4VBz-kzfJNwgmmpGCkg9QtZ9jAzmaJC/view?usp=drive_link)
+- 📝 Checkout my [resume](https://drive.google.com/file/d/1PJo4C22TKSqcueE6O32sQTgKPUEKDrpw/view?usp=sharing)
 
 - 💻 Most used line of code `git commit -m "Initial Commit"`
 
