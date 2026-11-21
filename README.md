@@ -1,133 +1,86 @@
+# Hi, I'm Jatin Gupta
 
-<div id="header" align="center">
-  <img src="./assets/banner2.gif"  />
-  <h1 align='center'>
-  Hi there, <img style="vertical-align: -30%" src="https://media.giphy.com/media/KGMzZvWa5su2O5LCVR/giphy.gif" width="50" height="50"> I'm Jatin Gupta 👨
-</h1>
+**Backend-focused full-stack engineer** | NestJS · Node.js · TypeScript · React/Next.js · AWS
 
-<h2> Software developer</h2> 
-</div> <br>
+Based in Gurugram, India (IST). Open to working in any time zone (US, Europe, Asia-Pacific).
 
-<!-- <img align="right" alt="Coding" width="400" src="./assets/banner.gif" /> -->
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+> **Open to work: remote full-time or contract roles, in any time zone.**
+> Looking for backend or full-stack work (NestJS / Node.js / TypeScript), including AI-integration features.
+> **Email me: [jatin.gupta.engineer@gmail.com](mailto:jatin.gupta.engineer@gmail.com?subject=Opportunity%20for%20Jatin) | [Message me on LinkedIn](https://www.linkedin.com/in/jatin-gupta9120/)**
 
-[![](https://visitcount.itsvg.in/api?id=jatin99&icon=5&color=5)](https://visitcount.itsvg.in)
+---
 
-<p align="left"> <a href="https://www.linkedin.com/in/jatin-gupta9120/" target="_blank"><img src="https://img.shields.io/twitter/follow/jatingupta9905?logo=twitter&style=for-the-badge" alt="@jatingupta9905" /></a> </p>
+## How I can help your team
 
-- 🌱 I’m currently learning **`Full Stack Development `**
+- Design and ship backend APIs and microservices (NestJS, Node.js, TypeScript) with MongoDB or PostgreSQL
+- Build full-stack features end to end with React/Next.js, and deploy them on AWS
+- Integrate third-party systems: Salesforce, DocuSign, MRI Software, signed webhooks, OAuth 2.0
+- Add queues, caching and real-time features (Redis/BullMQ, Socket.IO) to make products faster and more reliable
+- Work independently with US and European clients, with clear async communication
 
-- 💬 Ask me about **`Data Structure,NestJs,Scalable Backend MERN, JAVA, Backend, Typescript, Javascript, Kafka,Docker,AWS`**
+---
 
-- 🚀 Love to talk about **`Backend frameworks like NestJs or ExpressJs`**
+## About me
 
-- 📝 Checkout my [resume](https://drive.google.com/file/d/1PJo4C22TKSqcueE6O32sQTgKPUEKDrpw/view?usp=sharing)
+- 2.5 years of experience building production APIs, microservices and web apps
+- Currently the sole engineer on 3 live client platforms: backend, frontend, AWS deployment and third-party integrations
+- Experience with real-time features (Socket.IO), queues (Redis/BullMQ), and integrations such as Salesforce, DocuSign, MRI Software and Google Document AI
+- Currently learning: LLM/RAG application development and Golang
+- 500+ DSA problems solved on LeetCode and GeeksforGeeks
 
-- 💻 Most used line of code `git commit -m "Initial Commit"`
+## What I work on
 
-- 💪 Passionate about **`Competitive Coding and Problem Solving`** 
+- **Virtual events platform** (NestJS, Next.js, MongoDB, AWS): queue-based event setup across six integrations, real-time chat and polls, 1,000+ concurrent users per event
+- **Property-management backend** (NestJS, MongoDB, Redis, BullMQ): leasing and financial modules, MRI Software API sync, DocuSign e-signature, document extraction with Google Document AI
+- **Sports app backend** (Express to NestJS migration): API response time cut 50%, with Redis caching and CI/CD
+- **Clinic FAQ Assistant** (LLM + RAG, in progress): Python, FastAPI, PostgreSQL with pgvector, Next.js
 
-- 📫 How to reach me - **jatinguptaworks@gmail.com**
-<!--
-- ⚡ Fun fact - **`I may be late to start, but I always finish early and strong!`**
--->
+## Tech stack
 
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-<br />
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-# **🌐 Connect With Me:**
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jatin-gupta9120/)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://x.com/jatingupta9905) 
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/21666282/jatin)
-<a href='https://hashnode.com/@jatin99' target="_blank"><img alt='hashnode' src='https://img.shields.io/badge/Hashnode-100000?style=plastic&logo=hashnode&logoColor=1D1AF1&labelColor=FFFFFF&color=FFFFFF'/></a>
-<a href='https://medium.com/@jatin99' target="_blank"><img alt='Medium' src='https://img.shields.io/badge/Medium-100000?style=plastic&logo=Medium&logoColor=000000&labelColor=475AC7&color=475AC7'/></a>
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.com/channels/@jatin99) 
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-<br />
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
- # **💻 Coding Profile:**
- 
-<p align="left">
-<a href='https://www.geeksforgeeks.org/user/jatingupta9120/' target="_blank"><img alt='geeksforgeeks' src='https://img.shields.io/badge/GeeksforGeeks-100000?style=plastic&logo=geeksforgeeks&logoColor=12FF00&labelColor=D7D4D4&color=FFFFFF'/></a>
-<a href="https://leetcode.com/u/Jatingupta9120/" target="_blank"><img alt='leetCODE' src='https://img.shields.io/badge/Leetcode-100000?style=plastic&logo=leetCODE&logoColor=000000&labelColor=F09A1A&color=FFFFFF'/></a>
-<a href='https://www.interviewbit.com/profile/jatin-gupta_272/' target="_blank"><img alt='scaler' src='https://img.shields.io/badge/InterviewBit-100000?style=plastic&logo=scaler&logoColor=EE8B29&labelColor=D7D4D4&color=FFFFFF'/></a>
-<a href='https://www.hackerrank.com/profile/2020B0121095' target="_blank"><img alt='hackerrank' src='https://img.shields.io/badge/HackerRank-100000?style=plastic&logo=hackerrank&logoColor=2EC866&labelColor=D7D4D4&color=FFFFFF'/></a>
-<a href='https://www.naukri.com/code360/profile/Jatinguptaa' target="_blank"><img alt='codingninjas' src='https://img.shields.io/badge/Coding_Ninjas-100000?style=plastic&logo=codingninjas&logoColor=EE8B29&labelColor=D7D4D4&color=FFFFFF'/></a>
-</p>
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-<br />
+## Connect
 
-# **💻 Languages and Tools:**
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jatin-gupta9120/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jatingupta9905)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Jatingupta9120/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/jatingupta9120/)
 
+## Let's work together
 
-![NestJs](https://img.shields.io/badge/nestjs-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![NextJs](https://img.shields.io/badge/nextjs-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
-![Nodejs](https://img.shields.io/badge/nodejs-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![ExpressJs](https://img.shields.io/badge/expressjs-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Vue](https://img.shields.io/badge/Vue-B73BFE?style=for-the-badge&logo=vite&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
-![NPM](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+I'm available for remote full-time or contract work. The quickest way to reach me:
 
+- Email: [jatin.gupta.engineer@gmail.com](mailto:jatin.gupta.engineer@gmail.com?subject=Opportunity%20for%20Jatin)
+- LinkedIn: [linkedin.com/in/jatin-gupta9120](https://www.linkedin.com/in/jatin-gupta9120/)
+- X: [@jatingupta9905](https://x.com/jatingupta9905)
 
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
-![Reduxt](	https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white) 
-![SpringBoot](https://img.shields.io/badge/Spring_Boot-F2F4F9?style=for-the-badge&logo=spring-boot)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![JIRA](https://img.shields.io/badge/Jira-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
+I'm happy to work in any time zone. When you write, please include the role or project, the stack, and the type of engagement (full-time or contract). I reply within a day.
 
-  
-![PLSQL](https://img.shields.io/badge/plsql-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+## GitHub stats
 
-
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" title="Git"/> </a> 
-![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
-
-![VSCode](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![VisualStudio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
-![IntellijIdea](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=black)
-
- 
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) 
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) 
-</p>
-
-<br />
-
-<!--
-# **📈 Activity Graph:**
-<p align="center">
-  
-[![Bharat's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Bharat2044&bg_color=000000&color=f2f2f2&line=5dff05&point=0011ff&area=true&hide_border=true)](https://github.com/Bharat2044/github-readme-activity-graph)
-
-</p>
--->
-<br />
-
-# **📊 GitHub Stats:**
-![](https://github-readme-stats.vercel.app/api?username=Jatingupta9120&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Jatingupta9120&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=true&layout=compact)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Jatingupta9120&theme=highcontrast&hide_border=true)
-
-<br />
-<!--
-# **🏆 GitHub Trophies:**
-![](https://github-profile-trophy.vercel.app/?username=Bharat2044&theme=discord&no-frame=false&no-bg=true&margin-w=4)
--->
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Jatingupta9120&theme=highcontrast&hide_border=true&count_private=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jatingupta9120&theme=highcontrast&hide_border=true&layout=compact)
