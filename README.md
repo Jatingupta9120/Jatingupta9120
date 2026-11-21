@@ -1,86 +1,85 @@
-# Hi, I'm Jatin Gupta
+<!-- Animated header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jatin%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%7C%20Full-Stack%20%7C%20AI%20Integrations&descAlignY=60&descSize=18" alt="Jatin Gupta header" width="100%" />
 
-**Backend-focused full-stack engineer** | NestJS · Node.js · TypeScript · React/Next.js · AWS
+<!-- Typing animation -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=720&height=45&lines=Backend-focused+full-stack+engineer;NestJS+%C2%B7+Node.js+%C2%B7+TypeScript;React+%2F+Next.js+deployed+on+AWS;Queues%2C+caching+and+real-time+systems;Learning+LLM+%2F+RAG+and+Golang" alt="Typing animation" />
+  </a>
+</p>
 
-Based in Gurugram, India (IST). Open to working in any time zone (US, Europe, Asia-Pacific).
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to%20work-Remote%20full--time%20or%20contract-2ea44f?style=for-the-badge" alt="Open to work" />
+  <img src="https://img.shields.io/badge/Timezone-IST%20%7C%20flexible-blue?style=for-the-badge" alt="Timezone" />
+</p>
 
-> **Open to work: remote full-time or contract roles, in any time zone.**
-> Looking for backend or full-stack work (NestJS / Node.js / TypeScript), including AI-integration features.
-> **Email me: [jatin.gupta.engineer@gmail.com](mailto:jatin.gupta.engineer@gmail.com?subject=Opportunity%20for%20Jatin) | [Message me on LinkedIn](https://www.linkedin.com/in/jatin-gupta9120/)**
+<p align="center">
+  <a href="mailto:jatin.gupta.engineer@gmail.com?subject=Opportunity%20for%20Jatin"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/jatin-gupta9120/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/jatingupta9905"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://leetcode.com/u/Jatingupta9120/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://www.geeksforgeeks.org/user/jatingupta9120/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+</p>
 
 ---
 
-## How I can help your team
+## 👋 About me
 
-- Design and ship backend APIs and microservices (NestJS, Node.js, TypeScript) with MongoDB or PostgreSQL
-- Build full-stack features end to end with React/Next.js, and deploy them on AWS
-- Integrate third-party systems: Salesforce, DocuSign, MRI Software, signed webhooks, OAuth 2.0
-- Add queues, caching and real-time features (Redis/BullMQ, Socket.IO) to make products faster and more reliable
-- Work independently with US and European clients, with clear async communication
+I'm a **backend-focused full-stack engineer** based in Gurugram, India (IST), working with teams across US, Europe and Asia-Pacific time zones.
 
----
-
-## About me
-
-- 2.5 years of experience building production APIs, microservices and web apps
-- Currently the sole engineer on 3 live client platforms: backend, frontend, AWS deployment and third-party integrations
-- Experience with real-time features (Socket.IO), queues (Redis/BullMQ), and integrations such as Salesforce, DocuSign, MRI Software and Google Document AI
-- Currently learning: LLM/RAG application development and Golang
+- 2.5 years building production APIs, microservices and web apps
+- Currently the **sole engineer on 3 live client platforms**: backend, frontend, AWS deployment and third-party integrations
+- Comfortable working independently with clear async communication
+- Currently learning **LLM / RAG application development** and **Golang**
 - 500+ DSA problems solved on LeetCode and GeeksforGeeks
 
-## What I work on
+## 🚀 How I can help your team
+
+| | |
+|---|---|
+| **Backend** | Design and ship APIs and microservices with NestJS, Node.js and TypeScript on MongoDB or PostgreSQL |
+| **Full-stack** | Build features end to end with React / Next.js and deploy on AWS |
+| **Integrations** | Salesforce, DocuSign, MRI Software, signed webhooks, OAuth 2.0 |
+| **Performance** | Queues, caching and real-time features with Redis, BullMQ and Socket.IO |
+| **AI features** | Add LLM-powered features and retrieval (RAG) to existing products |
+
+## 🛠️ What I work on
 
 - **Virtual events platform** (NestJS, Next.js, MongoDB, AWS): queue-based event setup across six integrations, real-time chat and polls, 1,000+ concurrent users per event
 - **Property-management backend** (NestJS, MongoDB, Redis, BullMQ): leasing and financial modules, MRI Software API sync, DocuSign e-signature, document extraction with Google Document AI
-- **Sports app backend** (Express to NestJS migration): API response time cut 50%, with Redis caching and CI/CD
+- **Sports app backend** (Express to NestJS migration): API response time cut by 50% with Redis caching and CI/CD
 - **Clinic FAQ Assistant** (LLM + RAG, in progress): Python, FastAPI, PostgreSQL with pgvector, Next.js
 
-## Tech stack
+## 🧰 Tech stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,nestjs,nodejs,express,react,nextjs,redux,tailwind&perline=10" alt="Languages and frameworks" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,aws,docker,kubernetes,githubactions,nginx,jest,postman,git&perline=11" alt="Data, cloud and tools" />
+</p>
 
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+## 📊 GitHub stats
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jatingupta9120&show_icons=true&theme=highcontrast&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jatingupta9120&theme=highcontrast&hide_border=true&layout=compact" alt="Top languages" />
+</p>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Jatingupta9120&theme=highcontrast&hide_border=true" alt="GitHub streak" />
+</p>
 
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jatingupta9120&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+</p>
 
-## Connect
+## 🤝 Let's work together
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jatin-gupta9120/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jatingupta9905)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Jatingupta9120/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/jatingupta9120/)
-
-## Let's work together
-
-I'm available for remote full-time or contract work. The quickest way to reach me:
+I'm available for **remote full-time or contract work** in any time zone. When you write, please include the role or project, the stack, and the type of engagement. I reply within a day.
 
 - Email: [jatin.gupta.engineer@gmail.com](mailto:jatin.gupta.engineer@gmail.com?subject=Opportunity%20for%20Jatin)
 - LinkedIn: [linkedin.com/in/jatin-gupta9120](https://www.linkedin.com/in/jatin-gupta9120/)
 - X: [@jatingupta9905](https://x.com/jatingupta9905)
 
-I'm happy to work in any time zone. When you write, please include the role or project, the stack, and the type of engagement (full-time or contract). I reply within a day.
-
-## GitHub stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Jatingupta9120&theme=highcontrast&hide_border=true&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jatingupta9120&theme=highcontrast&hide_border=true&layout=compact)
+<!-- Animated footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" width="100%" />
