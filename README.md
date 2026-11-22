@@ -109,6 +109,18 @@ Backend-focused full-stack engineer with **2.5 years** in production. I design A
 
 <p align="center"><sub>These are my current tools, not my limits. The right tool for the job comes first.</sub></p>
 
+### Skills at a glance
+
+**Languages:** TypeScript, JavaScript, Python (learning Golang)
+**Backend:** NestJS, Node.js, Express, REST APIs, microservices, WebSockets (Socket.IO), OAuth 2.0, webhooks
+**Frontend:** React, Next.js, Redux, Tailwind CSS
+**Databases:** MongoDB, PostgreSQL (pgvector), Redis
+**Queues and real-time:** BullMQ, Redis, Socket.IO
+**Cloud and DevOps:** AWS, Docker, Kubernetes, GitHub Actions, CI/CD, Nginx
+**AI:** LLM applications, RAG, FastAPI
+**Integrations:** Salesforce, DocuSign, MRI Software, Google Document AI
+**Testing and tools:** Jest, Postman, Git
+
 ### Currently learning
 
 - **LLM / RAG application development**, through the Clinic FAQ Assistant project
