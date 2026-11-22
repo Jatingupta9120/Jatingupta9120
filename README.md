@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20work-Remote%20full--time%20or%20contract-2ea44f?style=for-the-badge" alt="Open to work" />
-  <img src="https://img.shields.io/badge/Timezone-Any%20%7C%20flexible-blue?style=for-the-badge" alt="Timezone" />
+<img src="https://img.shields.io/badge/Availability-Remote%20%7C%20Full--Time%20%7C%20Contract-2ea44f?style=for-the-badge" alt="Availability" />
+<img src="https://img.shields.io/badge/Time%20Zone-Flexible%20Worldwide- blue?style=for-the-badge" alt="Time zone" />
 </p>
 
 <p align="center">
