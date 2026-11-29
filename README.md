@@ -61,7 +61,7 @@ drafts out. I built it to run my own channel.
 | Platform | What I built | Result |
 |---|---|---|
 | **Live virtual events** (Melonleaf client) | NestJS API, attendee app and admin dashboard; Daily.co WebRTC video (rooms up to 200, green rooms), real-time chat, Q&A and polls over Socket.io; Prometheus/Grafana alerts; AWS deploys with automatic rollback | Led the root-cause fix of a live audio incident in **2 days**, cut video load per attendee **3-4x**, fixed 7 more defects before the next event |
-| **Commercial leasing** (Melonleaf client) | NestJS + Next.js platform: **159 REST endpoints**, 36-page staff portal, 15-minute incremental sync with retries and a dead-letter store | DocuSign embedded signing with HMAC-verified webhooks; document intake with BullMQ + **Google Document AI**; 17 lease templates filled from deal data |
+| **Commercial leasing** (Melonleaf client) | NestJS + Next.js platform: **159 REST endpoints**, 36-page staff portal, 15-minute incremental sync with retries and a dead-letter store | DocuSign embedded signing with HMAC-verified webhooks; **AI document pipeline** on GCP: BullMQ + **Google Document AI** extract uploaded documents and turn them into leads (IAM-scoped service accounts); 17 lease templates filled from deal data |
 | **B2B wholesale ordering** (Melonleaf client) | NestJS API + Next.js frontend; orders run as one MongoDB transaction (stock, discounts, minimums) | Two-way **Salesforce** integration; AWS stack (EC2, S3/CloudFront, nginx, backups) and migration to MongoDB Atlas |
 | **[CricRadio](https://cricradio.com/)** (Lifease Solutions) | Architected the backend: Node.js/NestJS microservices, 10GB+ data, Express-to-NestJS migration, CI/CD | **100K+ downloads, 10K+ DAU**; API **800 ms to 400 ms**, DB load -35%, deploys 45 to 27 min, 99.5% availability |
 | **IGX** (Big Oh Tech) | Backend from scratch for India's first digital natural-gas trading platform: data model, CRUD and bulk-upload APIs, Redis caching, service gateway | Shared infrastructure every endpoint runs on |
@@ -85,7 +85,7 @@ drafts out. I built it to run my own channel.
 | **Backend** | TypeScript, Python, NestJS, Node.js, REST, microservices, Kafka, WebSockets, WebRTC (Daily.co), OAuth 2.0, webhooks |
 | **Data and queues** | PostgreSQL, MongoDB, Redis, BullMQ |
 | **Frontend** | React, Next.js, Tailwind CSS |
-| **Cloud and DevOps** | AWS (EC2, S3, CloudFront), Docker, Kubernetes, GitHub Actions, Nginx, Prometheus, Grafana |
+| **Cloud and DevOps** | AWS (EC2, S3, CloudFront), GCP (IAM, Document AI), Docker, Kubernetes, GitHub Actions, Nginx, Prometheus, Grafana |
 | **Integrations** | Salesforce, DocuSign, MRI Software, Google Document AI, YouTube Data API |
 
 <p align="center">
