@@ -67,6 +67,17 @@ drafts out. I built it to run my own channel.
 | **IGX** (Big Oh Tech) | Backend from scratch for India's first digital natural-gas trading platform: data model, CRUD and bulk-upload APIs, Redis caching, service gateway | Shared infrastructure every endpoint runs on |
 | **Clinic FAQ assistant** (personal, in progress) | RAG with Python, FastAPI, PostgreSQL + pgvector, Next.js | |
 
+
+### 🌐 Live products and client sites
+
+| Site | What it is |
+|---|---|
+| **[Lumos ERP](https://demo.lumoserp.com/)** | School management SaaS: attendance, marks and results, fee invoices and receipts, timetables and parent notices, with one workspace for admins, teachers, parents and students |
+| **[AyurCare Health](https://www.ayurcarehealth.com/)** | Ayurvedic health brand: formulations browsable by health concern, consultations, therapies, enquiries and hiring |
+| **[Divya Makeup Studio](https://divya-makeup-studio.vercel.app/)** | Bridal makeup studio and academy: services, classes and bookings |
+| **[Baahubali Gym](https://baahubali-gym.vercel.app/)** | Gym website: training programs, memberships and free-trial booking |
+| **[SinghMunch](https://sher-e-punjab-frontend.vercel.app/)** | Restaurant ordering: menu to doorstep, delivery or collection, online or cash payment, order tracking |
+
 ---
 
 ## Why founders hire me
