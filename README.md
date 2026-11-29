@@ -9,7 +9,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-Full--Stack%20%7C%20Backend%20%7C%20AI%20Engineer%20%7C%20FDE%20%7C%20Founding-2ea44f?style=for-the-badge" alt="Open to Full-Stack, Backend, AI Engineer, FDE and Founding Engineer roles" />
-  <img src="https://img.shields.io/badge/Remote-US%20%26%20Worldwide-blue?style=for-the-badge" alt="Remote, US and worldwide" />
+  <img src="https://img.shields.io/badge/On--site-India-blue?style=for-the-badge" alt="On-site in India" />
+  <img src="https://img.shields.io/badge/Remote-Worldwide-blue?style=for-the-badge" alt="Remote worldwide" />
+  <img src="https://img.shields.io/badge/Full--time%20%7C%20Part--time%20%7C%20Freelance-purple?style=for-the-badge" alt="Full-time, part-time or freelance" />
   <img src="https://img.shields.io/badge/Replies-Within%20a%20Day-orange?style=for-the-badge" alt="Replies within a day" />
 </p>
 
@@ -34,7 +36,8 @@
   natural-gas trading platform.
 - **How I work:** I sit with the customer, find the real problem, ship fast, and stay accountable for it working.
   That is the forward-deployed engineer job, and it's how I already work.
-- **Where:** India, fully remote since February 2026. Full-time or contract, with overlap for US, Europe and APAC teams.
+- **Where and how:** on-site anywhere in India, or remote worldwide with overlap for US, Europe and APAC teams.
+  Full-time, part-time or freelance.
 
 👉 **Hiring?** [**Send an interview invite**](mailto:jatin.gupta.engineer@gmail.com?subject=Interview%20invite%20for%20Jatin): a role link or two lines is enough. I reply within a day.
 
@@ -112,13 +115,13 @@ drafts out. I built it to run my own channel.
 
 ## 📬 Interview me
 
-Open to **Full-Stack, Backend, AI Engineer, Forward-Deployed Engineer and Founding Engineer** roles, remote,
-full-time or contract. Best fit: teams adding AI to a real product, where I can own the backend and the AI part.
+Open to **Full-Stack, Backend, AI Engineer, Forward-Deployed Engineer and Founding Engineer** roles:
+**on-site in India or remote worldwide**, as **full-time, part-time or freelance**. Best fit: teams adding AI to a real product, where I can own the backend and the AI part.
 Send any of these and I'll reply within a day:
 
 1. A role or job link
 2. The problem you're hiring for, in a few lines
-3. Full-time, contract or a paid trial project
+3. Full-time, part-time, freelance or a paid trial project
 
 - Email: [jatin.gupta.engineer@gmail.com](mailto:jatin.gupta.engineer@gmail.com?subject=Interview%20invite%20for%20Jatin)
 - LinkedIn: [linkedin.com/in/jatin-gupta9120](https://www.linkedin.com/in/jatin-gupta9120/)
