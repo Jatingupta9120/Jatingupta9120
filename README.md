@@ -29,7 +29,7 @@
   document AI). My latest proof is [ReelForge AI](https://github.com/Jatingupta9120/reelforge-ai), an open-source AI
   video pipeline.
 - **Proof:** 2.5 years in production. Software Engineer at **Melonleaf Consulting**, where I'm the **sole engineer
-  on 3 client platforms**, coordinating directly with client teams. Before that I architected **CricRadio**
+  on 3 client platforms**, coordinating directly with client teams. Before that I architected **[CricRadio](https://cricradio.com/)**
   (100K+ Play Store downloads, 10K+ daily users) and built the backend of **IGX**, India's first digital
   natural-gas trading platform.
 - **How I work:** I sit with the customer, find the real problem, ship fast, and stay accountable for it working.
@@ -63,7 +63,7 @@ drafts out. I built it to run my own channel.
 | **Live virtual events** (Melonleaf client) | NestJS API, attendee app and admin dashboard; Daily.co WebRTC video (rooms up to 200, green rooms), real-time chat, Q&A and polls over Socket.io; Prometheus/Grafana alerts; AWS deploys with automatic rollback | Led the root-cause fix of a live audio incident in **2 days**, cut video load per attendee **3-4x**, fixed 7 more defects before the next event |
 | **Commercial leasing** (Melonleaf client) | NestJS + Next.js platform: **159 REST endpoints**, 36-page staff portal, 15-minute incremental sync with retries and a dead-letter store | DocuSign embedded signing with HMAC-verified webhooks; document intake with BullMQ + **Google Document AI**; 17 lease templates filled from deal data |
 | **B2B wholesale ordering** (Melonleaf client) | NestJS API + Next.js frontend; orders run as one MongoDB transaction (stock, discounts, minimums) | Two-way **Salesforce** integration; AWS stack (EC2, S3/CloudFront, nginx, backups) and migration to MongoDB Atlas |
-| **CricRadio** (Lifease Solutions) | Architected the backend: Node.js/NestJS microservices, 10GB+ data, Express-to-NestJS migration, CI/CD | **100K+ downloads, 10K+ DAU**; API **800 ms to 400 ms**, DB load -35%, deploys 45 to 27 min, 99.5% availability |
+| **[CricRadio](https://cricradio.com/)** (Lifease Solutions) | Architected the backend: Node.js/NestJS microservices, 10GB+ data, Express-to-NestJS migration, CI/CD | **100K+ downloads, 10K+ DAU**; API **800 ms to 400 ms**, DB load -35%, deploys 45 to 27 min, 99.5% availability |
 | **IGX** (Big Oh Tech) | Backend from scratch for India's first digital natural-gas trading platform: data model, CRUD and bulk-upload APIs, Redis caching, service gateway | Shared infrastructure every endpoint runs on |
 | **Clinic FAQ assistant** (personal, in progress) | RAG with Python, FastAPI, PostgreSQL + pgvector, Next.js | |
 
