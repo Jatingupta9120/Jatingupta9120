@@ -1,14 +1,14 @@
 <!-- Animated header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jatin%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20engineer%20%C2%B7%20I%20ship%20real-time%20and%20AI%20products%20end%20to%20end&descAlignY=60&descSize=18" alt="Jatin Gupta, software engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jatin%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20engineer%20moving%20into%20AI%20%C2%B7%20I%20ship%20products%20end%20to%20end&descAlignY=60&descSize=18" alt="Jatin Gupta, software engineer" width="100%" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&height=45&lines=Sole+engineer+on+3+client+platforms;Built+CricRadio%3A+100K%2B+downloads%2C+10K%2B+DAU;Now+building+AI%3A+LLM+pipelines+%C2%B7+agents;Remote+for+US+%26+worldwide+teams" alt="AI Engineer, forward-deployed and founding engineer, remote worldwide" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&height=45&lines=Full-stack+engineer+%E2%86%92+AI+engineer;Sole+engineer+on+3+client+platforms;Built+CricRadio%3A+100K%2B+downloads%2C+10K%2B+DAU;Now+building+AI%3A+LLM+pipelines+%C2%B7+agents;Remote+for+US+%26+worldwide+teams" alt="AI Engineer, forward-deployed and founding engineer, remote worldwide" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20%7C%20FDE%20%7C%20Founding%20Engineer-2ea44f?style=for-the-badge" alt="Open to AI Engineer, FDE and Founding Engineer roles" />
+  <img src="https://img.shields.io/badge/Open%20to-Full--Stack%20%7C%20Backend%20%7C%20AI%20Engineer%20%7C%20FDE%20%7C%20Founding-2ea44f?style=for-the-badge" alt="Open to Full-Stack, Backend, AI Engineer, FDE and Founding Engineer roles" />
   <img src="https://img.shields.io/badge/Remote-US%20%26%20Worldwide-blue?style=for-the-badge" alt="Remote, US and worldwide" />
   <img src="https://img.shields.io/badge/Replies-Within%20a%20Day-orange?style=for-the-badge" alt="Replies within a day" />
 </p>
@@ -24,8 +24,10 @@
 
 ## For founders, in 30 seconds
 
-- **What I do:** I turn a business problem into a working product: the backend, real-time features, integrations,
-  AWS deployment, and now the AI around them (LLM pipelines, agents, document AI).
+- **What I do:** I'm a full-stack engineer moving into AI. I turn a business problem into a working product: the
+  backend, real-time features, integrations and AWS deployment, and now the AI around them (LLM pipelines, agents,
+  document AI). My latest proof is [ReelForge AI](https://github.com/Jatingupta9120/reelforge-ai), an open-source AI
+  video pipeline.
 - **Proof:** 2.5 years in production. Software Engineer at **Melonleaf Consulting**, where I'm the **sole engineer
   on 3 client platforms**, coordinating directly with client teams. Before that I architected **CricRadio**
   (100K+ Play Store downloads, 10K+ daily users) and built the backend of **IGX**, India's first digital
@@ -99,7 +101,8 @@ drafts out. I built it to run my own channel.
 
 ## 📬 Interview me
 
-Open to **AI Engineer, Forward-Deployed Engineer and Founding Engineer** roles, remote, full-time or contract.
+Open to **Full-Stack, Backend, AI Engineer, Forward-Deployed Engineer and Founding Engineer** roles, remote,
+full-time or contract. Best fit: teams adding AI to a real product, where I can own the backend and the AI part.
 Send any of these and I'll reply within a day:
 
 1. A role or job link
