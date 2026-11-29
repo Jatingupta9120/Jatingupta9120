@@ -1,9 +1,9 @@
 <!-- Animated header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jatin%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20engineer%20%C2%B7%20I%20ship%20LLM%20products%20end%20to%20end&descAlignY=60&descSize=18" alt="Jatin Gupta, AI engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jatin%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20engineer%20%C2%B7%20I%20ship%20real-time%20and%20AI%20products%20end%20to%20end&descAlignY=60&descSize=18" alt="Jatin Gupta, software engineer" width="100%" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&height=45&lines=AI+Engineer+%C2%B7+LLM+pipelines+%C2%B7+Agents;Forward-deployed+%2F+founding+engineer;I+own+it+end+to+end%3A+build%2C+ship%2C+support;Remote+for+US+%26+worldwide+teams" alt="AI Engineer, forward-deployed and founding engineer, remote worldwide" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&height=45&lines=Sole+engineer+on+3+client+platforms;Built+CricRadio%3A+100K%2B+downloads%2C+10K%2B+DAU;Now+building+AI%3A+LLM+pipelines+%C2%B7+agents;Remote+for+US+%26+worldwide+teams" alt="AI Engineer, forward-deployed and founding engineer, remote worldwide" />
   </a>
 </p>
 
@@ -24,13 +24,15 @@
 
 ## For founders, in 30 seconds
 
-- **What I do:** I turn a business problem into a working AI product: LLM pipelines, agents, RAG, and the backend,
-  integrations and deployment around them.
-- **Proof:** 2.5 years in production. I'm the **only engineer on 3 live client platforms**, from first call to
-  launch to the support after it.
+- **What I do:** I turn a business problem into a working product: the backend, real-time features, integrations,
+  AWS deployment, and now the AI around them (LLM pipelines, agents, document AI).
+- **Proof:** 2.5 years in production. Software Engineer at **Melonleaf Consulting**, where I'm the **sole engineer
+  on 3 client platforms**, coordinating directly with client teams. Before that I architected **CricRadio**
+  (100K+ Play Store downloads, 10K+ daily users) and built the backend of **IGX**, India's first digital
+  natural-gas trading platform.
 - **How I work:** I sit with the customer, find the real problem, ship fast, and stay accountable for it working.
   That is the forward-deployed engineer job, and it's how I already work.
-- **Where:** Gurugram, India. Remote, full-time or contract, with overlap for US, Europe and APAC teams.
+- **Where:** India, fully remote since February 2026. Full-time or contract, with overlap for US, Europe and APAC teams.
 
 👉 **Hiring?** [**Send an interview invite**](mailto:jatin.gupta.engineer@gmail.com?subject=Interview%20invite%20for%20Jatin): a role link or two lines is enough. I reply within a day.
 
@@ -52,34 +54,36 @@ drafts out. I built it to run my own channel.
 
 `Python` `faster-whisper` `LLMs` `ffmpeg` `YouTube Data API + OAuth` `pytest`
 
-### 🏢 Client platforms I own end to end
+### 🏢 Production work
 
-| What the business needed | What I built | Result |
+| Platform | What I built | Result |
 |---|---|---|
-| Run live online events | Virtual events platform: queue-based setup across six integrations, real-time chat and polls | **1,000+ concurrent users** per event |
-| Slow app, unhappy users | Express to NestJS migration with Redis caching and CI/CD | **50% faster** API responses |
-| Leases and finances in one place | Property-management backend: DocuSign e-signature, MRI Software sync, Google Document AI extraction | Contracts signed online, data synced automatically |
-| Customer questions answered instantly | Clinic FAQ assistant with RAG (in progress) | Python, FastAPI, PostgreSQL + pgvector, Next.js |
+| **Live virtual events** (Melonleaf client) | NestJS API, attendee app and admin dashboard; Daily.co WebRTC video (rooms up to 200, green rooms), real-time chat, Q&A and polls over Socket.io; Prometheus/Grafana alerts; AWS deploys with automatic rollback | Led the root-cause fix of a live audio incident in **2 days**, cut video load per attendee **3-4x**, fixed 7 more defects before the next event |
+| **Commercial leasing** (Melonleaf client) | NestJS + Next.js platform: **159 REST endpoints**, 36-page staff portal, 15-minute incremental sync with retries and a dead-letter store | DocuSign embedded signing with HMAC-verified webhooks; document intake with BullMQ + **Google Document AI**; 17 lease templates filled from deal data |
+| **B2B wholesale ordering** (Melonleaf client) | NestJS API + Next.js frontend; orders run as one MongoDB transaction (stock, discounts, minimums) | Two-way **Salesforce** integration; AWS stack (EC2, S3/CloudFront, nginx, backups) and migration to MongoDB Atlas |
+| **CricRadio** (Lifease Solutions) | Architected the backend: Node.js/NestJS microservices, 10GB+ data, Express-to-NestJS migration, CI/CD | **100K+ downloads, 10K+ DAU**; API **800 ms to 400 ms**, DB load -35%, deploys 45 to 27 min, 99.5% availability |
+| **IGX** (Big Oh Tech) | Backend from scratch for India's first digital natural-gas trading platform: data model, CRUD and bulk-upload APIs, Redis caching, service gateway | Shared infrastructure every endpoint runs on |
+| **Clinic FAQ assistant** (personal, in progress) | RAG with Python, FastAPI, PostgreSQL + pgvector, Next.js | |
 
 ---
 
 ## Why founders hire me
 
-- **I own outcomes, not tickets.** I've run client platforms alone: scoping, building, deploying and fixing.
+- **I own outcomes, not tickets.** I run client platforms alone: architecture, building, AWS, deploying and support.
 - **I'm comfortable in front of customers.** I ask questions until I understand the problem, and I say so when
   something isn't worth building.
-- **I ship, then measure.** I write evals and tests so you know a change helped.
+- **I fix production fast.** Root cause, fix, then rehearsals and monitoring so it doesn't happen again.
 - **I communicate async, clearly.** Short written updates, no disappearing for weeks.
 
 ## Stack
 
 | | |
 |---|---|
-| **AI** | LLM applications, agents and pipelines, RAG with pgvector, speech-to-text (Whisper), evals, Claude, Ollama, FastAPI |
-| **Backend** | Python, TypeScript, NestJS, Node.js, REST, microservices, WebSockets, OAuth 2.0, webhooks |
+| **AI** | LLM pipelines, RAG with pgvector, Google Document AI, speech-to-text (Whisper), evals, Claude, Ollama, FastAPI |
+| **Backend** | TypeScript, Python, NestJS, Node.js, REST, microservices, Kafka, WebSockets, WebRTC (Daily.co), OAuth 2.0, webhooks |
 | **Data and queues** | PostgreSQL, MongoDB, Redis, BullMQ |
 | **Frontend** | React, Next.js, Tailwind CSS |
-| **Cloud and DevOps** | AWS, Docker, Kubernetes, GitHub Actions, Nginx |
+| **Cloud and DevOps** | AWS (EC2, S3, CloudFront), Docker, Kubernetes, GitHub Actions, Nginx, Prometheus, Grafana |
 | **Integrations** | Salesforce, DocuSign, MRI Software, Google Document AI, YouTube Data API |
 
 <p align="center">
