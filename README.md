@@ -28,8 +28,9 @@
 
 - **What I do:** I'm a full-stack engineer moving into AI. I turn a business problem into a working product: the
   backend, real-time features, integrations and AWS deployment, and now the AI around them (LLM pipelines, agents,
-  document AI). My latest proof is [ReelForge AI](https://github.com/Jatingupta9120/reelforge-ai), an open-source AI
-  video pipeline.
+  document AI). My latest proof is two open-source builds:
+  [ReelForge AI](https://github.com/Jatingupta9120/reelforge-ai), an AI video pipeline, and
+  [Loopsend](https://loopsend-nu.vercel.app), a live product that turns a post link into a WhatsApp GIF.
 - **Proof:** 2.5 years in production. Software Engineer at **Melonleaf Consulting**, where I'm the **sole engineer
   on 3 client platforms**, coordinating directly with client teams. Before that I architected **[CricRadio](https://cricradio.com/)**
   (100K+ Play Store downloads, 10K+ daily users) and built the backend of **IGX**, India's first digital
@@ -58,6 +59,21 @@ drafts out. I built it to run my own channel.
   a policy engine against account flags, and a memory fix that runs two speech models on 8 GB.
 
 `Python` `faster-whisper` `LLMs` `ffmpeg` `YouTube Data API + OAuth` `pytest`
+
+### 🔁 [Loopsend](https://github.com/Jatingupta9120/loopsend): paste a post link, get a WhatsApp-ready GIF
+
+**[Try it live](https://loopsend-nu.vercel.app)** · free, no sign-up · [source and system design](https://github.com/Jatingupta9120/loopsend)
+
+Posts on X, Giphy, Tenor and other sites often can't be saved straight to WhatsApp. Loopsend finds the clip behind a
+link and converts it into a WhatsApp GIF, sticker, video or GIF file.
+
+- **Runs at zero hosting cost:** a FastAPI function on Vercel only resolves the link; the browser downloads the media
+  and converts it with ffmpeg.wasm.
+- **Safe with user links:** SSRF guard, and a size-capped proxy that only serves signed URLs.
+- **Designed to grow:** a server mode with Redis queues and workers, a system design document, 5 architecture
+  decision records, tests and CI.
+
+`Next.js` `TypeScript` `Python` `FastAPI` `ffmpeg.wasm` `yt-dlp` `PWA`
 
 ### 🏢 Production work
 
