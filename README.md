@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&height=45&lines=Full-stack+engineer+%E2%86%92+AI+engineer;Sole+engineer+on+3+client+platforms;Built+CricRadio%3A+100K%2B+downloads%2C+10K%2B+DAU;Now+building+AI%3A+LLM+pipelines+%C2%B7+agents;Remote+for+US+%26+worldwide+teams" alt="AI Engineer, forward-deployed and founding engineer, remote worldwide" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&height=45&lines=Full-stack+engineer+%E2%86%92+AI+engineer;Sole+engineer+on+3+client+platforms;Built+CricRadio%3A+100K%2B+downloads%2C+10K%2B+DAU;Now+building+AI%3A+multi-agent+systems+%C2%B7+RAG;Open-source+contributor+to+YC+startups;Remote+for+US+%26+worldwide+teams" alt="AI Engineer, forward-deployed and founding engineer, remote worldwide" />
   </a>
 </p>
 
@@ -28,9 +28,12 @@
 
 - **What I do:** I'm a full-stack engineer moving into AI. I turn a business problem into a working product: the
   backend, real-time features, integrations and AWS deployment, and now the AI around them (LLM pipelines, agents,
-  document AI). My latest proof is two open-source builds:
-  [ReelForge AI](https://github.com/Jatingupta9120/reelforge-ai), an AI video pipeline, and
-  [Loopsend](https://loopsend-nu.vercel.app), a live product that turns a post link into a WhatsApp GIF.
+  document AI). My latest proof:
+  [ClinicFlow AI](https://github.com/Jatingupta9120/clinicflow-ai), a multi-agent assistant with
+  [a live demo](https://clinicflow-ai-liart.vercel.app) and 45/46 evals passing, plus
+  [ReelForge AI](https://github.com/Jatingupta9120/reelforge-ai) and [Loopsend](https://loopsend-nu.vercel.app).
+- **Open source:** I contribute to YC-backed open-source projects. Currently fixing a Redis race condition in
+  [Pangolin](https://github.com/fosrl/pangolin) ([#4306](https://github.com/fosrl/pangolin/issues/4306)).
 - **Proof:** 2.5 years in production. Software Engineer at **Melonleaf Consulting**, where I'm the **sole engineer
   on 3 client platforms**, coordinating directly with client teams. Before that I architected **[CricRadio](https://cricradio.com/)**
   (100K+ Play Store downloads, 10K+ daily users) and built the backend of **IGX**, India's first digital
@@ -44,7 +47,29 @@
 
 ---
 
+## Open source
+
+| Project | Contribution | Status |
+|---|---|---|
+| [**fosrl/pangolin**](https://github.com/fosrl/pangolin) (YC, self-hosted tunnelled reverse proxy) | Fix a race in Docker container-chunk reassembly: concurrent WebSocket frames overwrote each other's chunk in a shared Redis key, so blueprints for sites with 15+ containers were never applied. Per-chunk keys, an atomic `SET NX` claim so a batch applies exactly once across gateway nodes, and a concurrency test. | 🔧 In progress · [#4306](https://github.com/fosrl/pangolin/issues/4306) |
+
+---
+
 ## Featured work
+
+### 🩺 [ClinicFlow AI](https://github.com/Jatingupta9120/clinicflow-ai): multi-agent clinic assistant
+
+**[Try the live demo](https://clinicflow-ai-liart.vercel.app)** · [2-minute video](https://github.com/Jatingupta9120/clinicflow-ai/blob/main/docs/demo.mp4) · [write-up: what I built and what broke](https://medium.com/@jatinofficial9120/i-built-a-multi-agent-clinic-assistant-to-learn-ai-engineering-heres-what-broke-8fab07ebc129)
+
+Answers patient questions from the clinic's own documents with citations, and books or cancels appointments.
+
+- **Multi-agent with LangGraph:** a safety agent and a supervisor route to FAQ and booking agents, with tool calling
+  and hand-off to a human when needed.
+- **Grounded answers:** hybrid-search RAG on pgvector; every answer cites the documents, and citations are checked.
+- **Safe actions:** the user confirms before any booking; conversation memory across turns.
+- **Measured:** a self-written eval set, **45 of 46 cases passing**, plus automated tests in GitHub Actions.
+
+`Python` `FastAPI` `LangGraph` `PostgreSQL + pgvector` `React` `TypeScript` `Docker`
 
 ### 🎬 [ReelForge AI](https://github.com/Jatingupta9120/reelforge-ai): AI pipeline that turns one video into a week of content
 
@@ -84,10 +109,10 @@ link and converts it into a WhatsApp GIF, sticker, video or GIF file.
 | **B2B wholesale ordering** (Melonleaf client) | NestJS API + Next.js frontend; orders run as one MongoDB transaction (stock, discounts, minimums) | Two-way **Salesforce** integration; AWS stack (EC2, S3/CloudFront, nginx, backups) and migration to MongoDB Atlas |
 | **[CricRadio](https://cricradio.com/)** (Lifease Solutions) | Architected the backend: Node.js/NestJS microservices, 10GB+ data, Express-to-NestJS migration, CI/CD | **100K+ downloads, 10K+ DAU**; API **800 ms to 400 ms**, DB load -35%, deploys 45 to 27 min, 99.5% availability |
 | **IGX** (Big Oh Tech) | Backend from scratch for India's first digital natural-gas trading platform: data model, CRUD and bulk-upload APIs, Redis caching, service gateway | Shared infrastructure every endpoint runs on |
-| **Clinic FAQ assistant** (personal, in progress) | RAG with Python, FastAPI, PostgreSQL + pgvector, Next.js | |
 
 
-### 🌐 Live products and client sites
+<details>
+<summary><b>🌐 Live products and client sites</b> (SaaS and websites I built for clients)</summary>
 
 | Site | What it is |
 |---|---|
@@ -96,6 +121,8 @@ link and converts it into a WhatsApp GIF, sticker, video or GIF file.
 | **[Divya Makeup Studio](https://divya-makeup-studio.vercel.app/)** | Bridal makeup studio and academy: services, classes and bookings |
 | **[Baahubali Gym](https://baahubali-gym.vercel.app/)** | Gym website: training programs, memberships and free-trial booking |
 | **[SinghMunch](https://sher-e-punjab-frontend.vercel.app/)** | Restaurant ordering: menu to doorstep, delivery or collection, online or cash payment, order tracking |
+
+</details>
 
 ---
 
@@ -111,15 +138,15 @@ link and converts it into a WhatsApp GIF, sticker, video or GIF file.
 
 | | |
 |---|---|
-| **AI** | LLM pipelines, RAG with pgvector, Google Document AI, speech-to-text (Whisper), evals, Claude, Ollama, FastAPI |
-| **Backend** | TypeScript, Python, NestJS, Node.js, REST, microservices, Kafka, WebSockets, WebRTC (Daily.co), OAuth 2.0, webhooks |
+| **AI** | Multi-agent systems (LangGraph), tool calling, MCP, LLM pipelines, RAG with pgvector, Google Document AI, speech-to-text (Whisper), evals, Claude, Ollama, FastAPI |
+| **Backend** | TypeScript, Python, Go, NestJS, Node.js, REST, microservices, Kafka, WebSockets, WebRTC (Daily.co), OAuth 2.0, webhooks |
 | **Data and queues** | PostgreSQL, MongoDB, Redis, BullMQ |
 | **Frontend** | React, Next.js, Tailwind CSS |
 | **Cloud and DevOps** | AWS (EC2, S3, CloudFront), GCP (IAM, Document AI), Docker, Kubernetes, GitHub Actions, Nginx, Prometheus, Grafana |
 | **Integrations** | Salesforce, DocuSign, MRI Software, Google Document AI, YouTube Data API |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,nestjs,nodejs,react,nextjs,postgres,mongodb,redis,aws,docker,kubernetes,githubactions&perline=13" alt="Python, TypeScript, NestJS, Node.js, React, Next.js, PostgreSQL, MongoDB, Redis, AWS, Docker, Kubernetes, GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=py,ts,go,nestjs,nodejs,react,nextjs,postgres,mongodb,redis,aws,docker,kubernetes,githubactions&perline=14" alt="Python, TypeScript, NestJS, Node.js, React, Next.js, PostgreSQL, MongoDB, Redis, AWS, Docker, Kubernetes, GitHub Actions" />
 </p>
 
 <p align="center">
