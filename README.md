@@ -52,6 +52,7 @@
 | Project | Contribution | Status |
 |---|---|---|
 | [**fosrl/pangolin**](https://github.com/fosrl/pangolin) (YC, self-hosted tunnelled reverse proxy) | Fix a race in Docker container-chunk reassembly: concurrent WebSocket frames overwrote each other's chunk in a shared Redis key, so blueprints for sites with 15+ containers were never applied. Per-chunk keys, an atomic `SET NX` claim so a batch applies exactly once across gateway nodes, and a concurrency test. | ✅ Merged · [#4337](https://github.com/fosrl/pangolin/pull/4337) |
+| [**taskdeskdev/taskdesk**](https://github.com/taskdeskdev/taskdesk) (self-hosted background AI agents) | Fix server mode running Codex launchers on the wrong Node when a system `node` came first on `PATH`, which made Codex turns fail. The service's own Node now takes priority, with tests. | ✅ Merged · [#3434](https://github.com/taskdeskdev/taskdesk/pull/3434) |
 
 ---
 
