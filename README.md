@@ -32,8 +32,8 @@
   [ClinicFlow AI](https://github.com/Jatingupta9120/clinicflow-ai), a multi-agent assistant with
   [a live demo](https://clinicflow-ai-liart.vercel.app) and 45/46 evals passing, plus
   [ReelForge AI](https://github.com/Jatingupta9120/reelforge-ai) and [Loopsend](https://loopsend-nu.vercel.app).
-- **Open source:** I contribute to YC-backed open-source projects. Currently fixing a Redis race condition in
-  [Pangolin](https://github.com/fosrl/pangolin) ([#4306](https://github.com/fosrl/pangolin/issues/4306)).
+- **Open source:** I contribute to YC-backed open-source projects. Latest: a merged fix for a Redis race condition in
+  [Pangolin](https://github.com/fosrl/pangolin) ([#4337](https://github.com/fosrl/pangolin/pull/4337)).
 - **Proof:** 2.5 years in production. Software Engineer at **Melonleaf Consulting**, where I'm the **sole engineer
   on 3 client platforms**, coordinating directly with client teams. Before that I architected **[CricRadio](https://cricradio.com/)**
   (100K+ Play Store downloads, 10K+ daily users) and built the backend of **IGX**, India's first digital
@@ -51,7 +51,7 @@
 
 | Project | Contribution | Status |
 |---|---|---|
-| [**fosrl/pangolin**](https://github.com/fosrl/pangolin) (YC, self-hosted tunnelled reverse proxy) | Fix a race in Docker container-chunk reassembly: concurrent WebSocket frames overwrote each other's chunk in a shared Redis key, so blueprints for sites with 15+ containers were never applied. Per-chunk keys, an atomic `SET NX` claim so a batch applies exactly once across gateway nodes, and a concurrency test. | 🔧 In progress · [#4306](https://github.com/fosrl/pangolin/issues/4306) |
+| [**fosrl/pangolin**](https://github.com/fosrl/pangolin) (YC, self-hosted tunnelled reverse proxy) | Fix a race in Docker container-chunk reassembly: concurrent WebSocket frames overwrote each other's chunk in a shared Redis key, so blueprints for sites with 15+ containers were never applied. Per-chunk keys, an atomic `SET NX` claim so a batch applies exactly once across gateway nodes, and a concurrency test. | ✅ Merged · [#4337](https://github.com/fosrl/pangolin/pull/4337) |
 
 ---
 
