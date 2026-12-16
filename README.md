@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&height=45&lines=Full-stack+engineer+%E2%86%92+AI+engineer;Sole+engineer+on+3+client+platforms;Built+CricRadio%3A+100K%2B+downloads%2C+10K%2B+DAU;Now+building+AI%3A+multi-agent+systems+%C2%B7+RAG;Open-source+contributor+to+YC+startups;Remote+for+US+%26+worldwide+teams" alt="AI Engineer, forward-deployed and founding engineer, remote worldwide" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&height=45&lines=Full-stack+engineer+%E2%86%92+AI+engineer;Sole+engineer+on+3+client+platforms;Built+CricRadio%3A+100K%2B+downloads%2C+10K%2B+DAU;Now+building+AI%3A+multi-agent+systems+%C2%B7+RAG;Open-source+contributor:+Pangolin+(YC)+%C2%B7+TaskDesk;Remote+for+US+%26+worldwide+teams" alt="AI Engineer, forward-deployed and founding engineer, remote worldwide" />
   </a>
 </p>
 
@@ -32,8 +32,9 @@
   [ClinicFlow AI](https://github.com/Jatingupta9120/clinicflow-ai), a multi-agent assistant with
   [a live demo](https://clinicflow-ai-liart.vercel.app) and 45/46 evals passing, plus
   [ReelForge AI](https://github.com/Jatingupta9120/reelforge-ai) and [Loopsend](https://loopsend-nu.vercel.app).
-- **Open source:** I contribute to YC-backed open-source projects. Latest: a merged fix for a Redis race condition in
-  [Pangolin](https://github.com/fosrl/pangolin) ([#4337](https://github.com/fosrl/pangolin/pull/4337)).
+- **Open source:** Merged fixes for a Redis race condition in
+  [Pangolin](https://github.com/fosrl/pangolin) (YC S25, [#4337](https://github.com/fosrl/pangolin/pull/4337)) and a server-mode bug in
+  [TaskDesk](https://github.com/taskdeskdev/taskdesk) ([#3434](https://github.com/taskdeskdev/taskdesk/pull/3434)).
 - **Proof:** 2.5 years in production. Software Engineer at **Melonleaf Consulting**, where I'm the **sole engineer
   on 3 client platforms**, coordinating directly with client teams. Before that I architected **[CricRadio](https://cricradio.com/)**
   (100K+ Play Store downloads, 10K+ daily users) and built the backend of **IGX**, India's first digital
