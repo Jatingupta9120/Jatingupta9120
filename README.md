@@ -54,6 +54,8 @@
 |---|---|---|
 | [**fosrl/pangolin**](https://github.com/fosrl/pangolin) (YC, self-hosted tunnelled reverse proxy) | Fix a race in Docker container-chunk reassembly: concurrent WebSocket frames overwrote each other's chunk in a shared Redis key, so blueprints for sites with 15+ containers were never applied. Per-chunk keys, an atomic `SET NX` claim so a batch applies exactly once across gateway nodes, and a concurrency test. | ✅ Merged · [#4337](https://github.com/fosrl/pangolin/pull/4337) |
 | [**taskdeskdev/taskdesk**](https://github.com/taskdeskdev/taskdesk) (self-hosted background AI agents) | Fix server mode running Codex launchers on the wrong Node when a system `node` came first on `PATH`, which made Codex turns fail. The service's own Node now takes priority, with tests. | ✅ Merged · [#3434](https://github.com/taskdeskdev/taskdesk/pull/3434) |
+| [**fosrl/pangolin**](https://github.com/fosrl/pangolin) (YC) | Close raw resource listeners when a resource is disabled. | 🔍 In review · [#4361](https://github.com/fosrl/pangolin/pull/4361) |
+| [**rivet-dev/rivet**](https://github.com/rivet-dev/rivet) (YC) | Report, with a reproduction: a connection action with an unencodable argument never settles. | 🐛 Issue open · [#6095](https://github.com/rivet-dev/rivet/issues/6095) |
 
 ---
 
@@ -101,6 +103,15 @@ link and converts it into a WhatsApp GIF, sticker, video or GIF file.
   decision records, tests and CI.
 
 `Next.js` `TypeScript` `Python` `FastAPI` `ffmpeg.wasm` `yt-dlp` `PWA`
+
+### 🏨 [Pandawan HMS](https://github.com/Jatingupta9120/pandawan-hms): hotel management system with QR room service
+
+Front desk, room calendar, guest ordering by QR code, kitchen tickets, housekeeping and GST invoicing for a resort.
+
+- **Money-safe:** integer paise, idempotency keys on creates, and compare-and-set status changes, so a retry never double-charges.
+- **Real time:** a guest orders from the room, the kitchen is alerted, and delivery posts the charge to the bill.
+
+`Go` `SQLite` `React Native` `Expo` `TypeScript`
 
 ### 🏢 Production work
 
@@ -162,6 +173,7 @@ link and converts it into a WhatsApp GIF, sticker, video or GIF file.
 
 Open to **Full-Stack, Backend, AI Engineer, Forward-Deployed Engineer and Founding Engineer** roles:
 **on-site in India or remote worldwide**, as **full-time, part-time or freelance**. Best fit: teams adding AI to a real product, where I can own the backend and the AI part.
+Open-source maintainers: I also take short, fixed-scope contract work on your project.
 Send any of these and I'll reply within a day:
 
 1. A role or job link
