@@ -35,6 +35,7 @@
 - **Open source:** Merged fixes for a Redis race condition in
   [Pangolin](https://github.com/fosrl/pangolin) (YC S25, [#4337](https://github.com/fosrl/pangolin/pull/4337)) and a server-mode bug in
   [TaskDesk](https://github.com/taskdeskdev/taskdesk) ([#3434](https://github.com/taskdeskdev/taskdesk/pull/3434)).
+  Two more Pangolin PRs are in review ([#4361](https://github.com/fosrl/pangolin/pull/4361), [#4386](https://github.com/fosrl/pangolin/pull/4386)).
 - **Proof:** 2.5 years in production. Software Engineer at **Melonleaf Consulting**, where I'm the **sole engineer
   on 3 client platforms**, coordinating directly with client teams. Before that I architected **[CricRadio](https://cricradio.com/)**
   (100K+ Play Store downloads, 10K+ daily users) and built the backend of **IGX**, India's first digital
