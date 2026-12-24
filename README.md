@@ -35,7 +35,8 @@
 - **Open source:** Merged fixes for a Redis race condition in
   [Pangolin](https://github.com/fosrl/pangolin) (YC S25, [#4337](https://github.com/fosrl/pangolin/pull/4337)) and a server-mode bug in
   [TaskDesk](https://github.com/taskdeskdev/taskdesk) ([#3434](https://github.com/taskdeskdev/taskdesk/pull/3434)).
-  Two more Pangolin PRs are in review ([#4361](https://github.com/fosrl/pangolin/pull/4361), [#4386](https://github.com/fosrl/pangolin/pull/4386)).
+  Two more Pangolin PRs are in review ([#4361](https://github.com/fosrl/pangolin/pull/4361), [#4386](https://github.com/fosrl/pangolin/pull/4386)),
+  and I test other contributors' Pangolin PRs.
 - **Proof:** 2.5 years in production. Software Engineer at **Melonleaf Consulting**, where I'm the **sole engineer
   on 3 client platforms**, coordinating directly with client teams. Before that I architected **[CricRadio](https://cricradio.com/)**
   (100K+ Play Store downloads, 10K+ daily users) and built the backend of **IGX**, India's first digital
@@ -57,7 +58,23 @@
 | [**taskdeskdev/taskdesk**](https://github.com/taskdeskdev/taskdesk) (self-hosted background AI agents) | Fix server mode running Codex launchers on the wrong Node when a system `node` came first on `PATH`, which made Codex turns fail. The service's own Node now takes priority, with tests. | ✅ Merged · [#3434](https://github.com/taskdeskdev/taskdesk/pull/3434) |
 | [**fosrl/pangolin**](https://github.com/fosrl/pangolin) (YC) | Close raw resource listeners when a resource is disabled. | 🔍 In review · [#4361](https://github.com/fosrl/pangolin/pull/4361) |
 | [**fosrl/pangolin**](https://github.com/fosrl/pangolin) (YC) | Allow NS delegation for the domains defined in `config.yml` (`type: ns`), so a base domain can be delegated to Pangolin's DNS. The issue is assigned to me. | 🔍 In review · [#4386](https://github.com/fosrl/pangolin/pull/4386) for issue [#4135](https://github.com/fosrl/pangolin/issues/4135) |
-| [**rivet-dev/rivet**](https://github.com/rivet-dev/rivet) (YC) | Report, with a reproduction: a connection action with an unencodable argument never settles. | 🐛 Issue open · [#6095](https://github.com/rivet-dev/rivet/issues/6095) |
+| [**1inch/sdks**](https://github.com/1inch/sdks) (DeFi SDKs) | Check the event topic before decoding Aqua logs, so other events are no longer read as `Docked`; document fetching event logs with viem. | 🔍 In review · [#144](https://github.com/1inch/sdks/pull/144), [#145](https://github.com/1inch/sdks/pull/145) |
+| [**1inch/cross-chain-sdk**](https://github.com/1inch/cross-chain-sdk) | Mark the ESM build output as a module. | 🔍 In review · [#101](https://github.com/1inch/cross-chain-sdk/pull/101) |
+| [**fosrl/pangolin**](https://github.com/fosrl/pangolin) (YC) | Report: the domain namespaces list omits namespaces whose id differs from their domain id. | 🐛 Issue open · [#4396](https://github.com/fosrl/pangolin/issues/4396) |
+| [**rivet-dev/rivet**](https://github.com/rivet-dev/rivet) (YC) | Report, with a reproduction: a connection action with an unencodable argument never settles. | ✅ Issue closed as completed · [#6095](https://github.com/rivet-dev/rivet/issues/6095) |
+
+**Code reviews on Pangolin:** I run other contributors' PRs against the old code and report what I find. For example,
+the authors followed up on [#4249](https://github.com/fosrl/pangolin/pull/4249) (list totals counting other orgs' rows),
+[#4385](https://github.com/fosrl/pangolin/pull/4385) (blueprint export dropping `policy` and `rules`) and
+[#4381](https://github.com/fosrl/pangolin/pull/4381) (overlapping CIDR allocation, added IPv6 tests).
+
+**Smaller fixes in review:**
+[TorBox media center #72](https://github.com/TorBox-App/torbox-media-center/pull/72) ·
+[Hydrata run_anuga #55](https://github.com/Hydrata/run_anuga/pull/55) ·
+[Cyborg proxy #1](https://github.com/Cyborg-Network/cyborg-proxy/pull/1), [#2](https://github.com/Cyborg-Network/cyborg-proxy/pull/2) ·
+[project-raven #42](https://github.com/Laxcorp-Research/project-raven/pull/42) ·
+[Zbooni hammock #25](https://github.com/Zbooni/hammock/pull/25) ·
+[Vinelab RSS #18](https://github.com/Vinelab/RSS/pull/18)
 
 ---
 
